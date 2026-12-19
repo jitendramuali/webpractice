@@ -1,11 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-        Hello World
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laundry Mart</title>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header><h1>Welcome to Laundry Wallah / Laundry Mart.</h1></header>
+    <section>
+      <p>
+        Laundry Wallah / Laundry Mart is a reliable, customer-first laundry
+        service built to take the hassle out of everyday garment care. From
+        daily wear to delicate fabrics, we combine modern cleaning equipment
+        with eco-friendly detergents to keep your clothes fresh and
+        well-maintained. Our goal is to deliver consistent quality, transparent
+        pricing, and convenient turnaround times for busy individuals and
+        families. Whether you need a quick refresh before a meeting or thorough
+        seasonal care, you can count on us for careful handling from pickup to
+        delivery.
+      </p>
+    </section>
+
+    <!-- Image Section -->
+    <img
+      src="https://plus.unsplash.com/premium_vector-1736958195675-e44bde328d47?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+      width="600px"
+      alt="image row of washing machines filled with clothes"
+    />
+
+    <!-- Services Section -->
+    <section>
+      <h2>Our Services</h2>
+      <ul>
+        <li>Washing and Drying</li>
+        <li>Ironing and Folding</li>
+        <li>Dry Cleaning</li>
+        <li>Stain Removal</li>
+        <li>Express Services</li>
+        <li>Special Garment Care</li>
+      </ul>
+    </section>
+
+    <!-- Pricelist Section -->
+    <h2>Price List</h2>
+    <table border="2 solid black">
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Washing and Drying</td>
+          <td>Rs. 10.00</td>
+        </tr>
+        <tr>
+          <td>Dry Cleaning</td>
+          <td>Rs. 120.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- book a section  -->
+     <section>
+        <h2>Book Now</h2>
+        <form action="index.html" >
+            <label for="User"> User's Name :</label>
+            <input type="text" placeholder="Enter Your Name" id="User" required>
+            
+            <label for="Email"> Email :</label>
+            <input type="email" placeholder="Enter Your Email" id="Email" required>
+       
+            <label for="phone"> Phone :</label>
+            <input type="tel" placeholder="Enter 10 Digit Number" id="phone" pattern="[0-9]{10}" required >
+         
+            <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+        </form>
+     </section>
+     <br>
+     <!-- footer section -->
+      <footer>Contact Use at info@laundrymart.com</footer>
+  </body>
 </html>
