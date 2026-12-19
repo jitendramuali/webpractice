@@ -1,21 +1,49 @@
-# Hello World – HTML Project
+# Laundry Mart
 
-## Description
-This is a basic HTML project that displays "Hello World" on a web page.
+Welcome to **Laundry Mart**, a simple laundry service website built using HTML.
 
-## Project Structure
-- `index.html` – Main HTML file.
+About the Project
 
-## Technologies Used
+Laundry Mart provides information about laundry services, pricing, and an online booking form for customers.
+
+Features
+
+- Welcome Section
+- Laundry Service Introduction
+- Laundry Image
+- List of Available Services
+- Service Price List
+- Customer Booking Form
+- Name, Email, and Phone Number Fields
+- Reset and Submit Buttons
+- Contact Information
+
+Our Services
+
+- Washing and Drying
+- Ironing and Folding
+- Dry Cleaning
+- Stain Removal
+- Express Services
+- Special Garment Care
+
+Price List
+
+| Service | Price |
+|---|---:|
+| Washing and Drying | Rs. 10.00 |
+| Dry Cleaning | Rs. 120.00 |
+
+Technologies Used
+
 - HTML5
 
-## How to Run
-1. Open the project folder.
-2. Double-click `index.html`.
-3. The webpage will open in your default browser.
+How to Run
 
-## Output
-Hello World
+1. Download the project.
+2. Open the project folder.
+3. Open `index.html` in your web browser.
 
-## Requirements
-No additional software or installation is required. Any modern web browser can run this project.
+Contact
+
+*Email: info@laundrymart.com
