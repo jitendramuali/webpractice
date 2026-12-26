@@ -1,0 +1,46 @@
+body {
+  background-color: orange;
+}
+.head {
+  color: darkblue;
+}
+#bglime {
+  background-color: lime;
+}
+#para {
+  color: green;
+}
+p {
+  color: white;
+}
+
+ul > li {
+  color: white;
+}
+
+li:first-child a {
+  color: green;
+  background-color: yellow;
+}
+
+li:first-child a:hover {
+  color: yellow;
+  background-color: green;
+}
+
+li:last-child a {
+  color: blue;
+  background-color: cornflowerblue;
+}
+
+li:last-child a:hover {
+  color: cornflowerblue;
+  background-color: blue;
+}
+
+ol > li:nth-child(2) {
+  color: blue;
+}
+ol > li:nth-child(3) {
+  color: red;
+}
